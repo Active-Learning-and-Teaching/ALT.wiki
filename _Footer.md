@@ -9,7 +9,7 @@ For support or inquiries about ALT, please contact us via email at [byld@iiitd.a
 
 
 ### Follow Us
-Stay updated with the latest news and updates about ALT-Research:
+Stay updated with the latest news and updates about ALT:
 - [GitHub](https://github.com/Active-Learning-and-Teaching)
 
 ### Acknowledgements

@@ -19,13 +19,13 @@ This wiki serves as the comprehensive guide and documentation for the ALT projec
 
 ## Overview
 
-**ALT-Research** is an open-source mobile application aimed at facilitating active learning and teaching. This application allows educators to engage directly with students through real-time quizzes, feedback, and announcements, enhancing the traditional educational experience.
+**ALT** is an open-source mobile application aimed at facilitating active learning and teaching. This application allows educators to engage directly with students through real-time quizzes, feedback, and announcements, enhancing the traditional educational experience.
 
 ---
 
 ## Features
 
-**ALT-Research** includes several key features that support both teaching and learning dynamics:
+**ALT** includes several key features that support both teaching and learning dynamics:
 
 ### For Instructors
 
@@ -54,7 +54,7 @@ This wiki serves as the comprehensive guide and documentation for the ALT projec
 
 ---
 
-These features collectively enhance the interactive learning environment, facilitating a dynamic and responsive educational experience in ALT-Research.
+These features collectively enhance the interactive learning environment, facilitating a dynamic and responsive educational experience in ALT.
 
 ## Installation Guide
 
